@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 100"
+     width="100"
+     height="100"
+     role="img"
+     aria-labelledby="emblem-title emblem-description">
+
+  <title id="emblem-title">Wayward Atlas Studio</title>
+
+  <desc id="emblem-description">
+    Mountain peaks within a compass ring,
+    with north and south directional markers.
+  </desc>
+
+  <g id="compass-ring">
+    <circle cx="50"
+            cy="50"
+            r="39"
+            fill="none"
+            stroke="#A8C4DA"
+            stroke-width="2"/>
+  </g>
+
+  <g id="mountain-peaks" fill="#20B8C6">
+    <path d="M13 66L37 35L48 48L64 25L88 66Z"/>
+  </g>
+
+  <g id="mountain-snowcaps" fill="#F2F5F8">
+    <path d="M37 35L48 48L43 48L37 44L29 47Z"/>
+    <path d="M64 25L78 49L65 42L57 45L51 44Z"/>
+  </g>
+
+  <g id="north-marker" fill="#20B8C6">
+    <path d="M50 4L55 17L50 14L45 17Z"/>
+  </g>
+
+  <g id="south-marker" fill="#A8C4DA">
+    <path d="M50 73L58 78L50 96L42 78Z"/>
+  </g>
+
+</svg>
